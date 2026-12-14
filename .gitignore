@@ -1,0 +1,5 @@
+# Backups e scripts locais (nao publicar)
+*.zip
+*.bat
+.claude/
+.vercel/
