@@ -2636,7 +2636,12 @@ html body footer.ft.sl .sl-pay .pt-pix{width:54px}html body footer.ft.sl .sl-pay
 @media(max-width:1100px){html body footer.ft.sl{padding:0 22px!important;border-radius:26px}html body footer.ft.sl .sl-top{flex-wrap:wrap;gap:14px 20px}html body footer.ft.sl .sl-c{flex-wrap:wrap;gap:8px 18px}html body footer.ft.sl .sp{display:none}html body footer.ft.sl .sl-rs{border-left:0;padding-left:0;margin-left:auto}html body footer.ft.sl .sl-cols{grid-template-columns:1fr 1fr;gap:0 24px}html body footer.ft.sl .sl-bot{justify-content:flex-start}}
 @media(max-width:620px){html body footer.ft.sl .sl-cols{grid-template-columns:1fr}html body footer.ft.sl .sl-col .ac:last-child{border-bottom:1px solid var(--ln)}html body footer.ft.sl .sl-col:last-child .ac:last-child{border-bottom:0}html body footer.ft.sl .sl-rs{border-left:0;padding-left:0}html body footer.ft.sl .sl-bot{flex-direction:column;align-items:flex-start;gap:12px}}
 @media(prefers-reduced-motion:reduce){html body footer.ft.sl .ac-p,html body footer.ft.sl .cv{transition:none}}
-</style><style id="aprovacao">#ed-ui{display:none!important}</style></head>
+</style><style id="hv-sound-menor">html body .hero .hv-sound{gap:8px;padding:5px 14px 5px 5px;border-radius:999px;background:rgba(8,36,70,.28);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.35);font-size:12.5px;font-weight:600;letter-spacing:.01em;text-shadow:none;opacity:.9;transition:opacity .25s,background .25s}
+html body .hero .hv-sound:hover{opacity:1;background:rgba(8,36,70,.42)}
+html body .hero .hv-sound i{width:28px;height:28px;box-shadow:none;font-style:normal}html body .hero .hv-sound:hover i{transform:none}
+html body .hero .hv-sound svg{width:13px;height:13px}html body .hero .hv-sound .hv-m{display:none!important}html body .hero .hv-sound .hv-p{display:block!important}
+html body .hero .hv-sound{right:6%;top:42%;bottom:auto;pointer-events:auto!important;z-index:6}
+@media (max-width:900px){html body .hero .hv-sound{padding:4px;right:16px!important;top:118px!important;bottom:auto}html body .hero .hv-sound i{width:26px;height:26px}html body .hero .hv-sound svg{width:12px;height:12px}}</style><style id="aprovacao">#ed-ui{display:none!important}</style></head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -2680,7 +2685,7 @@ html body footer.ft.sl .sl-pay .pt-pix{width:54px}html body footer.ft.sl .sl-pay
 
 <main>
   <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-depth" aria-hidden="true"><div class="hd-bg"></div><video class="hd-video" src="hero-tour.mp4" autoplay muted loop playsinline preload="auto" disablepictureinpicture tabindex="-1"></video><div class="hd-tone"></div><button type="button" class="hv-sound" aria-pressed="false"><i><svg class="hv-p" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><svg class="hv-m" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></i><span>Ver o tour com som</span></button><span class="hd-haze"></span></div>
+    <div class="hero-depth" aria-hidden="true"><div class="hd-bg"></div><video class="hd-video" src="hero-tour.mp4" autoplay muted loop playsinline preload="auto" disablepictureinpicture tabindex="-1"></video><div class="hd-tone"></div><button type="button" class="hv-sound" aria-label="Ver o tour desde o início"><i><svg class="hv-p" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><svg class="hv-m" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></i><span>Ver o tour</span></button><span class="hd-haze"></span></div>
     <div class="photo" aria-hidden="true">
     <div class="coat" aria-hidden="true">
       <svg class="coat-logo" viewBox="639.5 114.5 252.5 120.5">
@@ -3742,9 +3747,7 @@ var red=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(!red){var b=false;function cyc(){if(document.hidden||document.body.classList.contains('ed-on')){setTimeout(cyc,1000);return}
  b=!b;h.classList.toggle('show-b',b);setTimeout(cyc,b?6000:13800)}setTimeout(cyc,13800)}
 var v=h.querySelector('.hd-video'),bt=h.querySelector('.hv-sound');if(!v||!bt)return;
-bt.addEventListener('click',function(){var on=bt.getAttribute('aria-pressed')!=='true';
- if(on){v.muted=false;v.currentTime=0;v.volume=1;var p=v.play();if(p&&p.catch)p.catch(function(){});bt.setAttribute('aria-pressed','true');bt.querySelector('span').textContent='Desligar o som'}
- else{v.muted=true;bt.setAttribute('aria-pressed','false');bt.querySelector('span').textContent='Ver o tour com som'}});})();</script><script id="rsf-js">(function(){var f=document.querySelector('#opcoes .rsf-fit');if(!f)return;
+v.muted=true;bt.addEventListener('click',function(){v.muted=true;try{v.currentTime=0}catch(x){}var p=v.play();if(p&&p.catch)p.catch(function(){})});})();</script><script id="rsf-js">(function(){var f=document.querySelector('#opcoes .rsf-fit');if(!f)return;
 function fit(){f.style.setProperty('--rsf-s',(f.clientWidth/1440).toFixed(4))}
 fit();addEventListener('resize',fit);if(window.ResizeObserver)new ResizeObserver(fit).observe(f);})();</script><script id="fts-js">(function(){var f=document.querySelector('footer.ft.sl');if(!f)return;f.addEventListener('click',function(e){var h=e.target.closest('.ac-h');if(!h)return;var a=h.parentNode,o=!a.classList.contains('open');a.classList.toggle('open',o);h.setAttribute('aria-expanded',o)})})();</script></body>
 </html>
